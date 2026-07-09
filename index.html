@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<!-- Modified by Md Shahed Hossain (ID: 25229530) from the "Car Racing Website Template" by freewebsitetemplates.com -->
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>BYD Fan Hub - Build Your Dreams</title>
+	<link rel="stylesheet" href="css/style.css" type="text/css">
+</head>
+<body>
+	<!-- e) Visible link back to the original template, so it's easy to compare -->
+	<div class="original-template-note">
+		This site was built by modifying a free template &mdash;
+		<a href="https://freewebsitetemplates.com/preview/carracingwebtemplate/index.html" target="_blank">
+			view the original "Car Racing Website Template" here
+		</a>
+	</div>
+
+	<div class="page">
+		<!-- a) Welcome message, added with JS, appears ONLY on this (index) page -->
+		<div id="welcome-banner" class="welcome-banner"></div>
+
+		<div class="header">
+			<a href="index.html" id="logo"><img src="images/logo.svg" alt="BYD Fan Hub logo"></a>
+			<ul>
+				<li class="selected">
+					<a href="index.html">Home</a> <span>Build Your Dreams</span>
+				</li>
+				<li>
+					<a href="about.html">About</a> <span>BYD's story</span>
+				</li>
+				<li>
+					<a href="news.html">News</a> <span>Model spotlights</span>
+				</li>
+				<li>
+					<a href="contact.html">Contact</a> <span>Get in touch</span>
+				</li>
+			</ul>
+			<div class="featured">
+				<h2>BYD: Build Your Dreams</h2>
+				<p>
+					BYD Auto is a Chinese manufacturer that has grown from a battery maker into one of
+					the world's largest electric vehicle producers, known for its in-house Blade Battery
+					and deep vertical integration across the EV supply chain.
+				</p>
+				<a href="about.html">view more</a>
+			</div>
+		</div>
+		<div class="body">
+			<div class="sidebar">
+				<div>
+					<h3>Connect</h3>
+					<a href="https://en.wikipedia.org/wiki/BYD_Auto" target="_blank" id="twitter">wiki</a>
+					<a href="https://www.bydglobal.com/" target="_blank" id="fb">official</a>
+					<a href="https://commons.wikimedia.org/wiki/Category:BYD_automobiles" target="_blank" id="googleplus">photos</a>
+				</div>
+				<div>
+					<div>
+						<h3>Popular models</h3>
+						<ul>
+							<li>
+								<h4><a href="news.html">BYD Seal</a></h4>
+								<p>
+									A sleek electric sedan built on BYD's e-Platform 3.0.
+								</p>
+							</li>
+							<li>
+								<h4><a href="news.html">BYD Atto 3</a></h4>
+								<p>
+									A compact electric SUV, one of BYD's first big export hits.
+								</p>
+							</li>
+							<li>
+								<h4><a href="news.html">BYD Dolphin</a></h4>
+								<p>
+									A compact electric hatchback popular in city driving.
+								</p>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div>
+					<div>
+						<h3>Why BYD</h3>
+						<ul>
+							<li>
+								<h4><a href="about.html">Blade Battery</a></h4>
+								<p>
+									A safer, longer-lasting LFP battery design.
+								</p>
+							</li>
+							<li>
+								<h4><a href="about.html">Vertical integration</a></h4>
+								<p>
+									BYD builds its own batteries, chips, and semiconductors.
+								</p>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="content">
+				<h1>Welcome to my BYD fan page.</h1>
+				<a href="https://commons.wikimedia.org/wiki/Category:BYD_Seal_06_GT" target="_blank">
+					<img src="https://commons.wikimedia.org/wiki/Special:FilePath/BYD_Seal_06_GT_001.jpg" alt="BYD Seal 06 GT">
+				</a>
+				<p>
+					I made this website for my Informatics & Computing class assignment. I picked BYD (Build
+					Your Dreams) because I've been researching the company for several other assignments this
+					term, covering its manufacturing strategy, its Blade Battery technology, and its rapid
+					growth into one of the largest EV makers in the world.
+				</p>
+				<p>
+					Feel free to look around: the About page covers BYD's background and technology, the News
+					page has short spotlights on a few current models, and below you can try a small tool I
+					built myself that suggests a BYD model based on what you're looking for.
+				</p>
+
+				<!-- c) Custom JS function, easy to see, takes user input -->
+				<div class="matcher-box">
+					<h3>Try it: BYD Model Matcher</h3>
+					<label for="priority">What matters most to you?</label>
+					<select id="priority">
+						<option value="budget">Low price / best value</option>
+						<option value="range">Longest driving range</option>
+						<option value="family">Space for a family</option>
+						<option value="city">Easy to park in the city</option>
+					</select>
+
+					<label for="body">Preferred body style</label>
+					<select id="body">
+						<option value="sedan">Sedan</option>
+						<option value="suv">SUV</option>
+						<option value="hatch">Hatchback</option>
+					</select>
+
+					<br>
+					<button onclick="matchModel()">Find my BYD</button>
+
+					<div id="matcher-result" class="matcher-result"></div>
+				</div>
+			</div>
+		</div>
+		<div class="footer">
+			<ul>
+				<li>
+					<a href="index.html">Home</a>
+				</li>
+				<li>
+					<a href="about.html">About</a>
+				</li>
+				<li>
+					<a href="news.html">News</a>
+				</li>
+				<li>
+					<a href="contact.html">Contact</a>
+				</li>
+			</ul>
+			<p>
+				&#169; 2026 BYD Fan Hub &mdash; a student project, not affiliated with BYD Auto
+			</p>
+		</div>
+		<!-- b) Footer credit with ID and name, present on every page -->
+		<p class="site-credit">Site by Md Shahed Hossain &middot; Student ID: 25229530</p>
+	</div>
+
+	<!-- Welcome message + custom function script - index page only -->
+	<script src="js/script.js"></script>
+</body>
+</html>
